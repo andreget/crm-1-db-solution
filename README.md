@@ -115,7 +115,7 @@ Alle kallene skal gi de samme statuskodene og svarene uansett hvilken implementa
 |---|---|---|---|
 | `ICustomerService` | `EfCustomerService` | Databasen, via EF | `AddScoped` |
 | | `DapperCustomerService` | Databasen, via Dapper og egen SQL | `AddScoped` |
-| `ICustomerService` | `JsonCustomerService` | `customers.json` | `AddScoped` |
+| | `JsonCustomerService` | `customers.json` | `AddScoped` |
 | | `XmlCustomerService` | `customers.xml` | `AddScoped` |
 | | `InMemoryCustomerService` | Liste i minnet, med de fem eksempelkundene | `AddSingleton` |
 | `IActivityService` | `EfActivityService` | Databasen, via EF | `AddScoped` |
